@@ -1,4 +1,4 @@
- # **Welcome to the Tabletop Smash College Edition Wiki! **
+ # Welcome to the Tabletop Smash College Edition Wiki!
 
  Hello world! I am Elliott and I'm aspiring to become a game designer!
 
@@ -24,3 +24,8 @@ Using Mark's video I made further progress in finishing my Frappy Bird project. 
 > For some reason, the program does not recognize "GetComponent"; UPDATE I simply had to read the script carefully and differentiate "FindGameObjectsWithTag" from "FindGameObjectWithTag" (a time consuming price of over relying on TAB without looking at whats automatically guessed), after that the code works as in the video.
 
 > It's 10:52PM right now and a little while ago, I built my first game (Frappy Bird)! Although it is now an executable on my computer, there is still room for improvement: I will need add a menu screen so the player won't be thrown into the chaos unprepared, I will then add a 'dead zone' for the player so the game will end if the player falls out of bounds, and cease the score counter to avoid a bug where the player's uncontrolled body can still gain points by flying between the pipes after receiving the game over screen.
+
+# Day 15 (9/19/2025)
+**Getting the Hang of Things**
+
+Yesterday I have created an alternative version of TableTop Smash, a 2D edition to get used to simple mechanics.
