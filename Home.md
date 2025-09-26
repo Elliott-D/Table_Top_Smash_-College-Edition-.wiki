@@ -7,54 +7,41 @@ I have laid the groundwork for my grand project (Tabletop Smash), this idea firs
 
 I started it off with a simple cube and plane as a placeholder player & platform, later on all I need is to add basic movement (WASD) and as a challenge the first main mechanic of the game: bottomless pitfalls!
 
-# Day 7 (9/11/2025)
-(Sorry for the gap, I was busy with other subjects in college)
+> Other "19" days can be found on "Frappy Bird Progress Page", sorry in advance for confusion.
 
-Final Project Progress: Currently my Unity Editor is processing version (QUICK UPDATE I CLICKED THE PROJECT TOO MANY TIMES AND MADE MULTIPLE   
-UNITIES)
+# DAY 21 (9/25/2025)
+ **Laying Down the GroundWork**
 
-> Good news my final project's file (also a Unity 6 version) had successfully been ported from HP to Mac, in shorter words I can work on this project on different devices with the help of a USB)
+I will do something a little different in comparison to the other days I have touched upon Unity. This time I will state the: the story, the gameplay, the stats of characters (at least 3), the maps, enemies for PVE, and potential bosses for the game.
 
-> I am currently making huge progress with the Flappy Bird/Frappy Bird project I have been tasked with, all thanks to "The Unity Tutorial for Complete Beginners" YouTube video by 'Game Maker's Toolkit': https://www.youtube.com/watch?v=XtQMytORBmM
+### Story
+The Toys of Table Top Smash all have...problems, making them eager to be in the spotlight of their owner's sight. In desperation, they fight each other for competition, pushing each other off the edge of certain surfaces leaving losers either forgotten for awhile or even broken after battle. 
 
-# Day 8 (9/12/2025)
-**Frappy Bird Highs and Lows**
+### Characters
+The first character is a Rubric cube referred to as _"Rudebricks"_, a tough character who slides across the stage weaponizing the momentum he carries. As a Rubric cube himself, he can gift himself special perks as of connecting colors by chance (at a press of a button): green for more health, yellow for stamina, blue for resistance, red for damage, white for lightning, orange for fire damage (damage over time), all at once if all faces have matching colors.
 
-Using Mark's video I made further progress in finishing my Frappy Bird project. I successfully made it to the 35:10 mark of the video (https://youtu.be/XtQMytORBmM?t=2110); However there is a "slight" problem with the code regarding one of it's most essential methods. 
+The second character is a historic battle figure known as _"Red Coat"_, a ranged marksman who delivers powerful shots upon a successful hit, when in close fights with others he tends to butt others with the end of the musket or even use a sword for more promising damage. The Red Coat has to struggle with which weapon to choose during the heat of the battle with various opponents, but nonetheless, with the ability to dash away and block attacks, the Red Coat will be a fighter fueled by skill.
 
-> For some reason, the program does not recognize "GetComponent"; UPDATE I simply had to read the script carefully and differentiate "FindGameObjectsWithTag" from "FindGameObjectWithTag" (a time consuming price of over relying on TAB without looking at whats automatically guessed), after that the code works as in the video.
+The third character planned is a _Queen_ from chess, she is a power melee fighter who leaps to her targets in the same pattern as her board game, sweeping around herself if opponents get too close. Despite her power, she can still be defeated if her limited movement is exploited, so to tip the scale, she summons pawns at the edge of the arena who will become different pieces if they manage to reach the other end of the map (they can still be knocked out by opponents!).
 
-> It's 10:52PM right now and a little while ago, I built my first game (Frappy Bird)! Although it is now an executable on my computer, there is still room for improvement: I will need add a menu screen so the player won't be thrown into the chaos unprepared, I will then add a 'dead zone' for the player so the game will end if the player falls out of bounds, and cease the score counter to avoid a bug where the player's uncontrolled body can still gain points by flying between the pipes after receiving the game over screen.
+### Maps / Arenas
 
-# Day 15 (9/19/2025)
-**Getting the Hang of Things**
+Bed: "A bed is a (mostly) comfy place to rest, but perhaps a dangerous place to rest when others are mad."
 
-Yesterday I have created an alternative version of TableTop Smash, a 2D edition to get used to simple mechanics.
+Wardrobe: "Who wants to play dress up? No one? Well, I guess these clothes and automatic drawers can be distracting..."
 
-# Day 18 (9/22/2025)
-**The Final Touches of Frappy Bird**
+Rug: "You can't fall if you're already on the floor right? Right? These other friends of yours look welcoming! Maybe not..."
 
-At this late hour of 10PM I am adding additional features to Frappy Bird before submitting it on Thursday;
-Sorry for not making any updates regarding TableTop Smash, I have been more focused on Frappy Bird before it's deadline arrives.
-I plan to make VERY small updates to the "Final" Game just to keep things at the similar level of polish as Frappy Bird.
+Chess board: "Who knew a white and black field would last for generations? The Queen does, and she may (or may not) allow one to claim themselves as king here!
 
-# Day 20 (9/24/2025)
-**Minimal Gameplay, Burnt Time, and a future for better projects**
+### Enemies
 
-Once again, its almost 10PM (9:42PM as of typing) and Frappy Bird is incomplete despite a necessary bug fix.
+Dust bunnies: Very common on the floor, and are very adorable until they gang up on you. While they may be brittle they are strong in numbers.
 
-While I have successfully programmed/updated a boolean condition within the Middle Script, it was not before going through various methods which I thought were smarter approaches to the problem. 
+Dusty toys: forgotten by the owner for too long, desperation for attention is what remains in their minds, and the urge to push you off or bring you with them. Their abilities depend on what toy they are.
 
-- First I tackled the score on the player's script, I wondered how I could make an updating integer suddenly freeze (or become a constant value) mid gameplay, the result didn't work as I accidentally made the pipes un-spawnable after restarting.
+Army/Gang toys: Never working for oneself, they dream of becoming popular as a group, a truce with an opponent or sheer power is whats needed to get these toys off your board.
 
-- Then I decided to connect multiple scripts together similar to how the MiddleScript read the LogicScript, only to get lost in my own spaghetti code.
+### Bosses
 
-- Unfortunately, I then thought it was a good idea to transform the middle empty game object into a prefab. This was an attempt to use a public game object slot to drag an asset into the script (just like the game over scene). After getting frustrated with trying to connect it from prefab view of the pipes, I deleted the middle game object and then got up from my desk with regret after trying to undo the action. 
-
-I had to rebuild the empty object from scratch.
-
-After all of these attempts I finally had a bright idea of updating a boolean condition within the MiddleScript that was responsible for the scoring in the first place. Pairing the program with the birdScript, the player could no longer score while in game over.
-
-Due to my tendencies of doing things last minute, I don't have enough time to add more features beside the title screen once I am done. This project could have been more polished if I cared for it more frequently, I now worry if I keep developing games at the same rate it would take months if not seasons for a single (small) game to be finished.
-
-However, there is still room for improvement. During this exercise for instance, I am getting more aquatinted with Unity's strengths and weaknesses as I go along. The more I play around with Unity whether it is through worthy progress (finding a good solution) or running in circles (procrastinating or going through trail & error) I will learn about myself and the inner workings of this game engine. If retain faith in myself, I will become a better developer, in and out of my beloved field, and make a good impact once everything falls into place.
+Rocket Racer: A racer who made a discovery of rockets and a rocket launcher! Winning was made easy with this sinister strategy and he is no longer afraid of running into anyone on the arenas anymore. Perhaps its time someone changes the dynamic...
