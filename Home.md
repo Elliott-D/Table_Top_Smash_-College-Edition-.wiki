@@ -45,3 +45,12 @@ Army/Gang toys: Never working for oneself, they dream of becoming popular as a g
 ### Bosses
 
 Rocket Racer: A racer who made a discovery of rockets and a rocket launcher! Winning was made easy with this sinister strategy and he is no longer afraid of running into anyone on the arenas anymore. Perhaps its time someone changes the dynamic...
+
+Battle-rina: A ballerina who outfitted herself with a sharp dress (literally!), with classic moves turned into combat methods, Battle-rina will make it a show to break for!
+
+# DAY 24 (9/28/2025)
+ 
+I have updated the UI a bit. While the buttons are not attached to any scripts yet, I made them as a place holder for how the menu screen should look like.
+
+> Added MenuScreen Scene, with text and two buttons as a placeholder for playing and modifying settings in-game.
+> Renamed first scene to "ArenaPlayer"
