@@ -54,3 +54,10 @@ I have updated the UI a bit. While the buttons are not attached to any scripts y
 
 > Added MenuScreen Scene, with text and two buttons as a placeholder for playing and modifying settings in-game.
 > Renamed first scene to "ArenaPlayer"
+
+# DAY 28 (10/2/2025)
+
+I have renamed the default square "Rudebric" to for reference, later on I plan to use inheritance to allow the characters to have their own script and from there I can make more characters easily.
+
+> Retextured default square
+> Updating Default_Player_Script
