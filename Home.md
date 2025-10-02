@@ -61,4 +61,6 @@ I have renamed the default square "Rudebric" to for reference, later on I plan t
 
 > Retextured default square
 
-> Updating "Default_Player_Script" 
+> Updating "Default Player Script" 
+
+> Added "Logic Script" to keep track of the player's position and destroy the player if they breach the boundary.
