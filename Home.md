@@ -70,3 +70,6 @@ I have renamed the default square "Rude brick" to for reference, later on I plan
 Yesterday I created a sprite sheet for Rude Brick using Photoshop (no AI) with the help of this tutorial by "Blackthronprod", this helped me find the art style I need for my game for a small price tag (thanks to my college account connected to Adobe). 
 
 Speaking of 'small price tag', I am currently using Garageband (free music software on Mac) to create music for the project, starting with the main theme which will have its leitmotif referenced throughout the game. 
+
+I plan to devote more time to the game throughout the week, even if its a little.
+> Added Rude Brick idle animation
