@@ -57,10 +57,16 @@ I have updated the UI a bit. While the buttons are not attached to any scripts y
 
 # DAY 28 (10/2/2025)
 
-I have renamed the default square "Rudebric" to for reference, later on I plan to use inheritance to allow the characters to have their own script and from there I can make more characters easily.
+I have renamed the default square "Rude brick" to for reference, later on I plan to use inheritance to allow the characters to have their own script and from there I can make more characters easily.
 
 > Retextured default square
 
 > Updating "Default Player Script" 
 
 > Added "Logic Script" to keep track of the player's position and destroy the player if they breach the boundary.
+
+# DAY 35 (10/19/2025)
+
+Yesterday I created a sprite sheet for Rude Brick using Photoshop (no AI) with the help of this tutorial by "Blackthronprod", this helped me find the art style I need for my game for a small price tag (thanks to my college account connected to Adobe). 
+
+Speaking of 'small price tag', I am currently using Garageband (free music software on Mac) to create music for the project, starting with the main theme which will have its leitmotif referenced throughout the game. 
