@@ -77,4 +77,5 @@ I plan to devote more time to the game throughout the week, even if its a little
 # DAY 37 (10/20/2025)
 
 Yesterday I was busy downloading Linux Ubuntu on one of my computers, I plan to get back on track in a few
+
 _Written at 2:00PM_
