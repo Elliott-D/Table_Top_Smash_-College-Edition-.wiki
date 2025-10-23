@@ -82,4 +82,4 @@ _Written at 2:00PM_
 
 # DAY 38 (10/21/2025)
 
-Today I started to design more pixel for other characters (Red Coat & Queen) but as day for presenting the graphics to my game design class draws near (Thursday), I plan to create and import an animation for the first enemy (Dust Bunny) then add a script to the enemy, as well as the Rude brick who will be the default character as of now.
+Today I started to design more pixel for other characters (Red Coat & Queen) but as the day for presenting the graphics to my game design class draws near (Thursday), I plan to create and import an animation for the first enemy (Dust Bunny) then add a script to the enemy, as well as the Rude brick who will be the default character as of now.
