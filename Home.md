@@ -87,3 +87,5 @@ Today I started to design more pixel for other characters (Red Coat & Queen) but
 # DAY 43 (10/26/2025) 
 
 Unfortunately, my midterm project didn't go as well as it should. So as a result I will be focused on testing out my game and importing a proper screenshot of the game while it runs.
+
+>Gave player script to Rude brick's animation, and it seems to work well so far!
