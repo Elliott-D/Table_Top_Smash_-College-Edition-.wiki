@@ -88,5 +88,9 @@ Today I started to design more pixel for other characters (Red Coat & Queen) but
 
 Unfortunately, my midterm project didn't go as well as it should. So as a result I will be focused on testing out my game and importing a proper screenshot of the game while it runs.
 
->Gave player script to Rude brick's animation, and it seems to work well so far!
-![alt](url)
+>Gave player script to Rude brick's animation, and
+ it seems to work well so far!
+
+<img width="2140" height="941" alt="Screenshot 2025-10-26 at 10 08 06 PM" src="https://github.com/user-attachments/assets/03ffd375-8800-4d0f-af7b-38391aa8fb75" />
+
+Here's an early screen shot
