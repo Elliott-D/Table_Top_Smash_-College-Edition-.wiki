@@ -98,3 +98,7 @@ Here's an early screen shot
 # DAY 53 (11/5/2025)
 
 I finished making the title/logo for my game, but I should be more focused on creating more scripts for the characters and gameplay.
+> Added Table Top Smash Logo
+
+![Table_Top_Smash_2D_logo copy](https://github.com/user-attachments/assets/f5e23fa6-a80f-413b-a3c6-6d8762865f57)
+
