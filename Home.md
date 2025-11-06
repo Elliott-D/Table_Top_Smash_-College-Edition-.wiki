@@ -94,3 +94,7 @@ Unfortunately, my midterm project didn't go as well as it should. So as a result
 <img width="2140" height="941" alt="Screenshot 2025-10-26 at 10 08 06 PM" src="https://github.com/user-attachments/assets/03ffd375-8800-4d0f-af7b-38391aa8fb75" />
 
 Here's an early screen shot
+
+# DAY 53 (11/5/2025)
+
+I finished making the title/logo for my game, but I should be more focused on creating more scripts for the characters and gameplay.
