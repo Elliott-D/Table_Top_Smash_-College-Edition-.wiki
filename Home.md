@@ -104,3 +104,11 @@ I finished making the title/logo for my game (though it won't display in-game), 
 
 
 ![Table_Top_Smash_2D_logo copy](https://github.com/user-attachments/assets/e6d473d7-838e-48b7-af87-de93b212a561)
+
+# DAY 54 (11/6/2025)
+
+After meeting with my instructor virtually, I made further changes to my game, including:
+* More scenes to represent different screens
+* Updates to programs to ensure the game's functionality
+
+I plan (and hopefully execute) more updates to my game while at college to quicken the development of its college/demo version, and to prove to myself that game design can be easy if I put more passion into it (side note, no AI used so far (not even the forced Google Gemini prompts!) only Unity forums & Youtube videos in case I get stuck, I fear that I would become a "vibe coder" if I rely on AI too much)
