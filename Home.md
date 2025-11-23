@@ -124,3 +124,5 @@ I finally added player movement! After many days (I procrastinated) I finally ad
 I added a new float variable that allows my character to speed up, the program's update was originally supposed to make a character dash to speed up only for a short time. I plan to either keep this "bug" as a feature to allow characters to speed up (specifically for Rudebricks to make his speed dangerous and advantageous for himself as a mechanic.) or just replace it and make a well programmed dash function.
 
 > Had fun while making this!
+
+> (Update on my "h" key, still broken after I tried to clean it at college, for the past days I had to copy and paste the letter I needed for a specific "h" so capitalizing was time consuming, as well as writing and programming in and out of school using the same keyboard. Thankfully I managed)
