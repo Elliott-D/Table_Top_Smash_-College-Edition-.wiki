@@ -119,3 +119,8 @@ I plan (and hopefully execute) more updates to my game while at college to quick
 
 I finally added player movement! After many days (I procrastinated) I finally added BASIC movement! I will work on the movements of the other characters. (Bad news my "h" key is broken, I will find quick fixes before the end of this week.
 
+# DAY 70 (11/22/2025)
+
+I added a new float variable that allows my character to speed up, the program's update was originally supposed to make a character dash to speed up only for a short time. I plan to either keep this "bug" as a feature to allow characters to speed up (specifically for Rudebricks to make his speed dangerous and advantageous for himself as a mechanic.) or just replace it and make a well programmed dash function.
+
+> Had fun while making this!
