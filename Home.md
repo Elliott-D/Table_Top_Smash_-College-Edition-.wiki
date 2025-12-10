@@ -126,3 +126,12 @@ I added a new float variable that allows my character to speed up, the program's
 > Had fun while making this!
 
 > (Update on my "h" key, still broken after I tried to clean it at college, for the past days I had to copy and paste the letter I needed for a specific "h" so capitalizing was time consuming, as well as writing and programming in and out of school using the same keyboard. Thankfully I managed)
+
+# DAY 88 (12/10/2025)
+
+> 2:23 PM
+
+Its been a while since I last addressed my game's progress (not the longest but still), using a bit of Copilots AI I added code for enemy movement, I hope this is the last time I will use AI in my project since aim to make my games "AI free" also to show case my skill. 
+
+Yesterday and today I have being creating the boss for my game (who is technically the final boss right now), I have finished his idle design in Photoshop. Due to the small amount of time I have for this project (I have to submit it this Thursday TOMORROW) I will make my game "bite sized" for my class.
+
