@@ -26,4 +26,6 @@ I plan to use Tabletop media class to look at other ways to make games if going 
 
 The two flopped games I mentioned earlier might get some upgrades if I decide to complete them down the road, heck they might even be successful games in the future if I pour enough effort.
 
+Here is a link for my WordPress site (it has my Graphic design work! Please mind the repeating page): https://gdeselliottd.wordpress.com/
+
 - This is Elliott Denito, signing off.
