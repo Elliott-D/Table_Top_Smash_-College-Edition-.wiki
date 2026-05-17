@@ -43,4 +43,9 @@ The Tabletop media class was a great starting ground for learning how to coopera
 
 # Cool! So, what now?
 
-   For certain I will move at my own pace, life will give me chores to do other than making animations and video games, so I won't be online for production constantly. As my tabletop and media class has taught me, I will have to adapt to changes in order to survive the game industry and see what is currently going on to see what the players want.
+   For certain I will move at my own pace, life will give me chores to do other than making animations and video games, so I won't be online for production constantly. As my tabletop and media class has taught me, I will have to adapt to changes in order to survive the game industry and see what is currently going on to see what the players want. Plus, simply listening to the players (like what Valve is doing for players who want a Steam Controller) can easily do numbers for your products when you show people that you care for them (hopefully Arrowhead will do the same for Helldivers 2).
+
+
+   With that being said, I look forward to becoming a good game designer in the near or far future.
+
+- Elliott Denito / Glitch Tortoise signing out
