@@ -29,3 +29,18 @@ The two flopped games I mentioned earlier might get some upgrades if I decide to
 Here is a link for my WordPress site (it has my Graphic design work! Please mind the repeating page): https://gdeselliottd.wordpress.com/
 
 - This is Elliott Denito, signing off.
+
+
+# Hello again, how was the Spring?
+
+The Spring Semester was a series of lessons useful for my game design career, while I have failed to publish one of my own games on itch.io I did manage to create an animation for my 3D animation class, which went well despite being ruffly animated in a few morning hours. The animation tested my knowledge of how to move a character and scenery objects using rigs I have created myself or just simply moving parented objects across an axis (which is what I did for the targets). Here is a YouTube link for viewing: https://youtu.be/owDD4ONC9Kw.
+
+
+The Tabletop media class was a great starting ground for learning how to cooperate with fellow developers. 
+   
+
+   We created an AR game using software we were not familiar with at first, nonetheless we overcame the slight complexities with creating an AR game using: google maps to find and create the right coordinates to path out our game, google docs to create a game design document containing story & gameplay, and our own phones to finally test out how the game appeared to players. I helped the group by creating the anchors for the billboards (which is why we needed IRL coordinates) to help give the game image frames, helping one team member bring his concept art of the game's monster to life as a JPEG (created with GIMP), and creating a trailer for our game via Blender's 2D animation format (the trailer can be viewed on my YouTube channel: https://www.youtube.com/watch?v=u5G0Zi_0iCU). 
+
+# Cool! So, what now?
+
+   For certain I will move at my own pace, life will give me chores to do other than making animations and video games, so I won't be online for production constantly. As my tabletop and media class has taught me, I will have to adapt to changes in order to survive the game industry and see what is currently going on to see what the players want.
